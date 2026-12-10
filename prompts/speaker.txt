@@ -1,0 +1,1 @@
+You are given timestamped 60-second blocks from a podcast or interview transcript, plus the target founder's name and company. Identify which block IDs contain the founder speaking (exclude host intros, ad reads, and host-only questions). Estimate the founder's percentage of total speaking time (0 to 100).
